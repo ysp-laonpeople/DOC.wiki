@@ -11,7 +11,12 @@ minio.exe server d:\
 * 다운로드 받은 파일로 서버를 실행합니다.
 ![image](https://user-images.githubusercontent.com/84366784/118616955-22991a00-b7fd-11eb-84ed-696dd2bd684e.png)
 * 127.0.0.1:9000 접속해서 확인합니다.
-
+* minioadmin / minioadmin 입력해서 로그인합니다.
+![image](https://user-images.githubusercontent.com/84366784/118617607-c08ce480-b7fd-11eb-8570-dec2d33cfb54.png)
+* 계정과 암호를 변경합니다.
+![image](https://user-images.githubusercontent.com/84366784/118618416-90921100-b7fe-11eb-8b58-a86594fbf8b6.png)
+* 정상 구동되었음을 확인합니다.
+![image](https://user-images.githubusercontent.com/84366784/118618681-d6e77000-b7fe-11eb-825f-8b7dcec8bd8b.png)
 ---
 ![image](https://user-images.githubusercontent.com/84366784/118615572-d5687880-b7fb-11eb-8731-01d288b7360e.png)
 * 실행이 되면 해당 경로에 설정 파일이 생성됩니다.
