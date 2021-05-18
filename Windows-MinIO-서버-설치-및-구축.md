@@ -6,6 +6,8 @@
 ### MinIO 서버 실행
 ![image](https://user-images.githubusercontent.com/84366784/118613973-3abb6a00-b7fa-11eb-9bb9-7c265828d45c.png)
 * 다운로드 받은 파일로 서버를 실행합니다.
+![image](https://user-images.githubusercontent.com/84366784/118616955-22991a00-b7fd-11eb-84ed-696dd2bd684e.png)
+* 127.0.0.1:9000 접속해서 확인합니다.
 ```
 minio.exe server d:\
 ```
