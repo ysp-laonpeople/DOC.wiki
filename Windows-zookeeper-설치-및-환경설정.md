@@ -18,6 +18,7 @@
 * ![image](https://user-images.githubusercontent.com/84366784/118899595-06ef5a00-b94a-11eb-9fcf-3290d51096dc.png)
 * ![image](https://user-images.githubusercontent.com/84366784/118899806-8e3ccd80-b94a-11eb-8575-8b9dd21f2f4b.png)
 ---
+
 ### zookeeper 환경 변수 설정
 * 제어판 -> 시스템 및 보안 -> 시스템 -> 고급 시스템 설정 -> 환경 변수
 * 시스템 변수 새로 만들기 -> 변수 이름에 ZOOKEEPER_HOME, 변수 값에 zookeeper 경로 입력 후 확인
