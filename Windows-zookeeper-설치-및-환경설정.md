@@ -25,3 +25,7 @@
 * 시스템 변수 Path 클릭 -> 편집
 * 새로 만들기 -> %ZOOKEEPER_HOME%\bin 입력 -> 확인
 * ![image](https://user-images.githubusercontent.com/84366784/118899488-cdb6ea00-b949-11eb-89aa-d29eca4d93ef.png)
+---
+# zookeeper 실행
+* /bin/zkServer.cmd 파일을 실행합니다.
+* ![image](https://user-images.githubusercontent.com/84366784/118900164-3fdbfe80-b94b-11eb-954f-bb9a72fbece1.png)
