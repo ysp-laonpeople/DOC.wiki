@@ -11,11 +11,11 @@
 * DataDir값을 변경합니다.
 ---
 ### Java 설치 및 환경설정
-* java 다운로드
-* https://java.com/ko/download/ie_manual.jsp?locale=ko
-* ![image](https://user-images.githubusercontent.com/84366784/118898996-c216f380-b948-11eb-94d9-15821e5a81ca.png)
+* java 다운로드(x64)
+* https://java.com/ko/download/manual.jsp
+* ![image](https://user-images.githubusercontent.com/84366784/119063574-6a45be80-ba14-11eb-8014-ccd51b396dbf.png)
 * java 환경 변수 설정
-* ![image](https://user-images.githubusercontent.com/84366784/118899595-06ef5a00-b94a-11eb-9fcf-3290d51096dc.png)
+* ![image](https://user-images.githubusercontent.com/84366784/119063625-8cd7d780-ba14-11eb-9578-ff07d6649385.png)
 * ![image](https://user-images.githubusercontent.com/84366784/118899806-8e3ccd80-b94a-11eb-8575-8b9dd21f2f4b.png)
 ---
 
