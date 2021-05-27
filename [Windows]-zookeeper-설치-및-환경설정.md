@@ -1,4 +1,5 @@
 ### zookeeper 다운로드
+* https://www.apache.org/dyn/closer.lua/zookeeper/zookeeper-3.7.0/apache-zookeeper-3.7.0-bin.tar.gz
 * ![image](https://user-images.githubusercontent.com/84366784/118621329-38104300-b801-11eb-987a-aebb3bb26e4e.png)
 * ![image](https://user-images.githubusercontent.com/84366784/118621462-58400200-b801-11eb-9c96-452be298c782.png)
 ---
