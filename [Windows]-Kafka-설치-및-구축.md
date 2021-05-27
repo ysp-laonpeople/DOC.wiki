@@ -9,7 +9,7 @@
 * ![image](https://user-images.githubusercontent.com/84366784/119788326-025c1000-bf0d-11eb-915c-51c499f6176a.png)
 * 해당경로로 로그 위치를 변경합니다.
 ### Kafka 실행
-* 설치 경로로 이동 후 cmd 창을 열고 'bin\windows\kafka-server-start.bat ..\..\config\server.properties'를 입력하여 실행한다.
+* 설치 경로로 이동 후 cmd 창을 열고 'bin/windows/kafka-server-start.bat ../../config/server.properties'를 입력하여 실행한다.
   
 * jvm.dll 오류 발생시 아래와 같이 server 폴더로 client 폴더를 복사해준다.
 * ![image](https://user-images.githubusercontent.com/84366784/118901510-6bacb380-b94e-11eb-932f-a04858102127.png)
