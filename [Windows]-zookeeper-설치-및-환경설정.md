@@ -5,11 +5,11 @@
 ---
 ### zookeeper 설치
 * 원하는 위치에 압축을 풀어줍니다.
-* ![image](https://user-images.githubusercontent.com/84366784/118621820-b66ce500-b801-11eb-8d96-d69e6d2148a5.png)
 * /data 폴더를 생성합니다.
-* /conf/zoo_sample.cfg 파일을 /data로 복사합니다.
 * ![image](https://user-images.githubusercontent.com/84366784/118622041-e4eac000-b801-11eb-8ae5-52ad55f9a97f.png)
-* DataDir값을 변경합니다.
+* /conf/zoo_sample.cfg 파일을 /conf/zoo.cfg로 복사합니다.
+* /conf/zoo.cfg파일의 DataDir값을 변경합니다.
+* ![image](https://user-images.githubusercontent.com/84366784/118621820-b66ce500-b801-11eb-8d96-d69e6d2148a5.png)
 ---
 ### Java 설치 및 환경설정
 * java 다운로드(x64)
