@@ -6,7 +6,7 @@
 * ![image](https://user-images.githubusercontent.com/84366784/120420651-b6431c80-c39f-11eb-9ce3-e44928482749.png)
 * Akka를 검색하고 설치합니다.
 * ![image](https://user-images.githubusercontent.com/84366784/120420809-0b7f2e00-c3a0-11eb-8b63-de1034e27dae.png)
-## Akka 연습하기
+## TestCode
 * ActorA.cs를 생성합니다.
 * ReceiveActor를 상속받습니다.
 * 기본 string 타입 수신을 구현합니다.
@@ -57,5 +57,6 @@ namespace AkkaTest
 }
 
 ```
-
-## TestCode
+* 프로그램을 실행합니다.
+* 입력한 내용을 ActorA가 정상적으로 수신받아 처리하는지 확인합니다.
+* ![image](https://user-images.githubusercontent.com/84366784/120442388-82c4ba00-c3c0-11eb-9d37-b50151c830eb.png)
