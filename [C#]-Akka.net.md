@@ -60,3 +60,6 @@ namespace AkkaTest
 * 프로그램을 실행합니다.
 * 입력한 내용을 ActorA가 정상적으로 수신받아 처리하는지 확인합니다.
 * ![image](https://user-images.githubusercontent.com/84366784/120442388-82c4ba00-c3c0-11eb-9d37-b50151c830eb.png)
+# 정리
+* Actor는 각 개별 Thread로 MessageQueue를 가지고 있습니다.
+* Actor는 비동기로 처리되기 때문에 다음 "Write message..."가 "Receive Message:testcode"보다 먼저 처리됩니다.
