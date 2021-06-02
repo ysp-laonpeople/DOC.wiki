@@ -1,0 +1,61 @@
+# Akka 시작하기
+## Akka .net 설치하기
+* Console Application 프로젝트를 생성합니다.
+* 솔루션 선택 후 마우스 우클릭 합니다.
+* NugetPacket 관리를 선택합니다.
+* ![image](https://user-images.githubusercontent.com/84366784/120420651-b6431c80-c39f-11eb-9ce3-e44928482749.png)
+* Akka를 검색하고 설치합니다.
+* ![image](https://user-images.githubusercontent.com/84366784/120420809-0b7f2e00-c3a0-11eb-8b63-de1034e27dae.png)
+## Akka 연습하기
+* ActorA.cs를 생성합니다.
+* ReceiveActor를 상속받습니다.
+* 기본 string 타입 수신을 구현합니다.
+``` csharp
+using Akka.Actor;
+using System;
+
+namespace AkkaTest
+{
+    public class ActorA: ReceiveActor
+    {
+        public ActorA()
+        {
+            Events();
+        }
+        void Events()
+        {
+            Receive<string>(msg => {
+                Console.WriteLine($"Receive Message:{msg}");
+            });
+        }
+    }
+}
+```
+* Program.cs 에 Actor를 생성합니다.
+* 사용자 키를 입력 받아 해당 내용을 ActorA로 Tell 합니다.
+```csharp
+using Akka.Actor;
+using System;
+
+namespace AkkaTest
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            var system = ActorSystem.Create("AkkaTest");
+            IActorRef actorA = system.ActorOf(Props.Create<ActorA>(), "ActorA");            
+
+            while (true)
+            {
+                Console.WriteLine("Write message...");
+                var readLine = Console.ReadLine();
+                actorA.Tell(readLine);
+            };
+        }
+    }
+}
+
+```
+
+## TestCode
