@@ -1,6 +1,6 @@
 
 ### SDK 다운로드
-* https://en.hikrobotics.com/machinevision/service/download?module=0
+* https://www.hikrobotics.com/en/machinevision/service/download?module=0
 ![1](https://user-images.githubusercontent.com/84366784/118590486-801d6e80-b7dd-11eb-98fc-bb2e54a6f866.png)
 * 환경에 맞는 SDK를 다운로드 받아 설치한다.
 ---
