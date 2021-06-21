@@ -1,6 +1,6 @@
 ## Telegraf 다운로드
-* https://dl.influxdata.com/influxdb/releases/influxdb2-2.0.7-windows-amd64.zip
-* ![image](https://user-images.githubusercontent.com/84366784/122697724-e8e68380-d280-11eb-9f8d-c409c19c3008.png)
+* https://dl.influxdata.com/telegraf/releases/telegraf-1.19.0_windows_amd64.zip
+* ![image](https://user-images.githubusercontent.com/84366784/122698954-6612f800-d283-11eb-9dab-4fba0c33a06b.png)
   
 ## 환경 설정
 * 환경변수 설정
