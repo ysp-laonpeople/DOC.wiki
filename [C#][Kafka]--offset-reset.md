@@ -44,4 +44,5 @@ this.consumer = new ConsumerBuilder<Ignore, string>(new ConsumerConfig()
 .Build();    
 
 ```
-this.isOffsetReset이 True인 경우에는 offset을 최근위치로 초기화하고 False인 경우에는 완료되지 않는 위치부터 처리되게 됩니다.
+this.isOffsetReset이 True인 경우에는 offset을 최근위치로 초기화 합니다.
+this.isOffsetReset이 False인 경우에는 완료되지 않는 위치부터 처리되게 됩니다.
