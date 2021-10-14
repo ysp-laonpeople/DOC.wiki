@@ -1,4 +1,6 @@
-* 내용은 추후 보충 필요
+topic의 partition에 message가 쌓이는 경우 반드시 처리 할 필요가 없는 경우가 있습니다.
+실시간으로 수신되는 Message만 처리해야 하는 경우 Offset을 Reset해서 쌓여있는 Message들을 무시하도록 합니다.
+
 * assigned 시점에 offset을 초기화합니다.
 
 ``` csharp
@@ -42,3 +44,4 @@ this.consumer = new ConsumerBuilder<Ignore, string>(new ConsumerConfig()
 .Build();    
 
 ```
+this.isOffsetReset이 True인 경우에는 offset을 최근위치로 초기화하고 False인 경우에는 완료되지 않는 위치부터 처리되게 됩니다.
