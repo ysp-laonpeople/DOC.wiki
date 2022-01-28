@@ -39,7 +39,8 @@ docker-compose up -d
 
 ### 테스트
 * ![image](https://user-images.githubusercontent.com/84366784/151471018-0c20365c-7796-4d7a-95ce-2dc37db9682f.png)
-
+* ![image](https://user-images.githubusercontent.com/84366784/151477697-28865c76-ad35-4bdc-b6b6-6a7dea25b552.png)
+  
 ## minio replica set
 * 2개의 replica set을 구성합니다.
 ### docker-compose.yml
