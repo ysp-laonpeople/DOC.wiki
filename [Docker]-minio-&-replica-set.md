@@ -12,7 +12,7 @@ services:
   minio1:
     image: "minio/minio:RELEASE.2022-01-08T03-11-54Z"
     command: server --address ":9001" --console-address ":9000" /data
-    expose:
+    ports:
       - "9000:9000"
       - "9001:9001"
     environment:
